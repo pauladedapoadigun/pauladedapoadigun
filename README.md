@@ -2,11 +2,9 @@
 
 ### Web Designer & CRO Specialist
 
-I design and optimize websites that help businesses communicate clearly, earn trust, and turn more visitors into enquiries and customers.
+I help businesses build clearer, more effective websites and e-commerce experiences — combining thoughtful design with conversion-focused thinking.
 
-My work focuses on the intersection of **website design, e-commerce, and conversion optimization** — building practical digital experiences around business goals, not just visual trends.
-
----
+My work focuses on the intersection of **website design, e-commerce, and conversion optimization**: creating digital experiences around business goals, not just visual trends.
 
 ## What I do
 
@@ -15,30 +13,24 @@ My work focuses on the intersection of **website design, e-commerce, and convers
 - **Conversion rate optimization (CRO)** — identifying friction across landing pages, product pages, and customer journeys.
 - **Lead generation experiences** — designing clear paths for visitors to enquire, request quotes, and book services.
 
-## Core tools & platforms
+## Experience
 
-| Area | Tools / platforms |
-| --- | --- |
-| Website platforms | WordPress, Elementor, Shopify |
-| Design & prototyping | Figma |
-| E-commerce | Shopify |
-| Optimization | UX review, conversion-focused page structure, CTA and funnel analysis |
-
-## How I approach projects
-
-1. **Understand the business goal** — define the audience, offer, and desired action.
-2. **Review the user journey** — identify friction, missing information, and trust gaps.
-3. **Design with purpose** — create a responsive experience with clear hierarchy and calls to action.
-4. **Improve and validate** — use feedback and performance data to guide the next iteration.
+- 7+ years of professional experience
+- 200+ completed projects
+- Experience across professional services, finance, lending, engineering, and e-commerce
 
 ## Portfolio
 
-I'm organizing selected website, e-commerce, and conversion-focused projects here. Each case study will explain the business challenge, my role, the solution, and the outcome where verified data is available.
+Explore my portfolio, services, selected projects, process and contact details:
+
+**[Visit my personal website](https://pauladedapoadigun.github.io/)**
 
 ## Let's connect
 
-For website design, Shopify, or conversion optimization projects, reach me through my [GitHub profile](https://github.com/pauladedapoadigun).
-
----
+- WhatsApp: [+234 907 728 0171](https://wa.me/2349077280171)
+- Phone: [+234 813 289 3841](tel:+2348132893841)
+- Email: [paul04adigun@gmail.com](mailto:paul04adigun@gmail.com)
+- Email: [adigunpaul2019@gmail.com](mailto:adigunpaul2019@gmail.com)
+- GitHub: [github.com/pauladedapoadigun](https://github.com/pauladedapoadigun)
 
 *Building clearer digital experiences. Improving the path from visitor to customer.*
